@@ -1,6 +1,22 @@
 Frontend
 
-<Link><Button></Button></Link> tuottaa forwardref warningeja. Link parantaa nextin toimintaa.
+\<Link>\<Button>\</Button>\</Link>" tuottaa forwardref warningeja. Link parantaa nextin toimintaa.
+-> Ratkaistu branchissa email-validation:
+
+`const Button = React.forwardRef(({ children, type, onClick }, ref) => {`
+`  if (type === 'button') {
+    return (
+      <StyledButton>
+        type="button"
+        onClick={onClick}
+        ref={ref}
+      >
+        {children}
+      </StyledButton>
+    )
+  }
+...`
+
 
 [questionId].jsx
 - pieni performanceongelma: getStaticProps & getStaticPaths molemmat hakee kysymykset erikseen -> 2 backend-hakua
