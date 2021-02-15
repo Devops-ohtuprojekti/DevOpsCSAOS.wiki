@@ -2,8 +2,7 @@ Frontend
 
 \<Link>\<Button>\</Button>\</Link>" tuottaa forwardref warningeja. Link parantaa nextin toimintaa.
 
--> Forwardref ratkaistu branchissa email-validation (11.02):
-[button.jsx](https://github.com/Devops-ohtuprojekti/DevOpsCSAOS/blob/email-validation/frontend/components/button.jsx). (Sami)
+-> tehty erilliset link ja button -komponentit ja molemmat tyyliteltyjä, link/button kombot turhia!
 
 [questionId].jsx
 - pieni performanceongelma: getStaticProps & getStaticPaths molemmat hakee kysymykset erikseen -> 2 backend-hakua
